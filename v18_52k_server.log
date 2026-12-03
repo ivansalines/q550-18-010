@@ -1,0 +1,32 @@
+SOURCE MANIFEST PASS 16 files
+SYNTHETIC EVENT + PHYSICAL 5D POSTURE TEST PASS
+MOCK GLOBAL-XI + MATERIAL CLOCK SEAM PASS
+Parent j authenticated 16 source and 9 output entries, SHA 8a9d02a181fc53eef4e68963b2a2561baa9dbb245bf1b8222cb8236b64e4f2ac
+PREFLIGHT PASS: genuine physical extension not executed
+Parent j authenticated 16 source and 9 output entries, SHA 8a9d02a181fc53eef4e68963b2a2561baa9dbb245bf1b8222cb8236b64e4f2ac
+DEEP PREFLIGHT PASS: j->i->h->g->f ancestry; no nonlinear extension
+Parent j authenticated 16 source and 9 output entries, SHA 8a9d02a181fc53eef4e68963b2a2561baa9dbb245bf1b8222cb8236b64e4f2ac
+Restaging archived nonlinear 10D model and kinetic 5D embedding...
+AUTHENTICATED MODEL: staging 10D physical solver
+Continuing physical reference original global xi 6.4 to 12.8
+ Continuing kick original_negative_1.0e-04
+   original_negative_1.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.581866e-08 angle 116.86deg
+ Continuing kick original_positive_1.0e-04
+   original_positive_1.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.581325e-08 angle 116.86deg
+ Continuing kick original_negative_3.0e-04
+   original_negative_3.0e-04 C zeros 7 G zeros 4 D minima 2 terminal D 1.424168e-07 angle 116.87deg
+ Continuing kick original_positive_3.0e-04
+   original_positive_3.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.422709e-07 angle 116.85deg
+Continuing physical reference autonomous global xi 6.4 to 12.8
+ Continuing kick autonomous_negative_1.0e-04
+   autonomous_negative_1.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.580829e-08 angle 116.88deg
+ Continuing kick autonomous_positive_1.0e-04
+   autonomous_positive_1.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.580292e-08 angle 116.88deg
+ Continuing kick autonomous_negative_3.0e-04
+   autonomous_negative_3.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.423232e-07 angle 116.89deg
+ Continuing kick autonomous_positive_3.0e-04
+   autonomous_positive_3.0e-04 C zeros 7 G zeros 2 D minima 1 terminal D 1.421782e-07 angle 116.87deg
+Q550 v18.52k completed: 48 / 48 checks; D minima 9
+SERVER RESULTS TEST PASS 8 kicks
+OUTPUT MANIFEST WRITTEN 10 files
+PACKED SERVER SENDBACK /root/elab1/hysteresis/q550_breathing_drift_and_five_dimensional_posture_transport_v18_52k_bundle_server_sendback.zip

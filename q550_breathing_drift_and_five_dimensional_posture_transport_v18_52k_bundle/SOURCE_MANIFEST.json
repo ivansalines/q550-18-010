@@ -1,0 +1,24 @@
+{
+  "version": "v18.52k",
+  "title": "Radial Breathing Drift & Five-Dimensional Posture Transport Audit",
+  "root": "q550_breathing_drift_and_five_dimensional_posture_transport_v18_52k_bundle",
+  "parent_j_archive_sha256": "8a9d02a181fc53eef4e68963b2a2561baa9dbb245bf1b8222cb8236b64e4f2ac",
+  "sha256": {
+    "MATHEMATICAL_PROTOCOL.md": "8f89321c2de1615fc2d18de5adc38e3dc46a490732af4bc7685f858e42862021",
+    "README.md": "172df4e2ada731ce126538dd5f8c8a1e4bd0b281e15dc3728349865abfb488b4",
+    "SCIENTIFIC_DECISION_RULES.md": "b6ca36c047910a932603ea93a6375027e230cdec328c1eebad0f84adccb409d4",
+    "SCIENTIFIC_REPORT.md": "cbfbc3043ba29ec776305e320956181f043c7dfcea5118a7e9c4aee95865c6fb",
+    "SOURCE_PROVENANCE.md": "af58d51de32601a4aa7ef36b8f63aedb38f7f760e0fe9565ed45331a3f77bbaf",
+    "inputs/q550_long_horizon_relative_breathing_posture_recurrence_v18_52j_bundle_server_sendback.zip": "8a9d02a181fc53eef4e68963b2a2561baa9dbb245bf1b8222cb8236b64e4f2ac",
+    "reference/parent_v18_52j_run_audit.py": "1ec5e9da0a3451e3d208d98f09caaf5c34f570a9f6e994ed2c28d172cc332834",
+    "requirements.txt": "e13491531df6eeb59d6420ef04d4b5651adec77439da3bccd7409e90f0988035",
+    "run_on_server.sh": "c8640d4117eb12e9974f0b93a9d1b3298df2bfafe7897a93368c618072c41607",
+    "scripts/pack_sendback.py": "bce120a510f3121cb9e54f76533e194cb5620761cb71e5cf3d023fa0c8e42541",
+    "scripts/run_audit.py": "4e31a630ceb7cbd7e8c0a6f309d8781ff720bbcb1e24f3b4d2f23b2ec3bb74c0",
+    "scripts/verify_source_manifest.py": "1e1de5209d601962db2012b1bfc9a85bdaf91e82dd66b92881186b344070312b",
+    "scripts/write_output_manifest.py": "f98de3e57e7a1be59f093e22fa6432d19fc062f620ed2ac56b9558578a43457a",
+    "tests/test_mock_restart.py": "ba3eb14588ff2e47a884e701ff0cc146daed02bdb2579f916dff15e60aaa4a99",
+    "tests/test_results.py": "43cfea7f195d78940e01eb8445c656a088c5a75ef8d5ea841755bed676123e16",
+    "tests/test_synthetic.py": "79863f5fe89dc2faa5da93d95c9742660044a4b841016554fd96fa04c1df32cd"
+  }
+}
